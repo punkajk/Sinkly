@@ -1,6 +1,6 @@
 # Sink - Flutter Mobile App
 
-A cross-platform Flutter mobile app for the [Sink link shortener](https://github.com/ccbikai/Sink) web application. Supports iOS and Android with platform-specific optimizations.
+A cross-platform Flutter mobile app for the [Sink link shortener](https://github.com/miantiao-me/Sink) web application. Supports iOS and Android with platform-specific optimizations.
 
 ## Features
 
